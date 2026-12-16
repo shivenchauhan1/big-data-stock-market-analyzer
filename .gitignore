@@ -1,0 +1,11 @@
+.DS_Store
+target/
+dataset/
+*.log
+*.class
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.iml

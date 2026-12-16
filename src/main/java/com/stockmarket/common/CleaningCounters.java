@@ -1,0 +1,13 @@
+package com.stockmarket.common;
+
+public enum CleaningCounters {
+    EMPTY_ROWS,
+    HEADER_ROWS,
+    MALFORMED_ROWS,
+    INVALID_ROWS,
+    VALID_ROWS,
+    CLEAN_RECORDS_WRITTEN,
+    EXACT_DUPLICATE_ROWS_REMOVED,
+    CONFLICTING_DUPLICATE_KEYS,
+    CONFLICTING_ROWS_REJECTED
+}
