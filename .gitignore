@@ -9,3 +9,18 @@ dataset/
 .idea/
 .vscode/
 *.iml
+# Local dashboard export (619k+ historical indicator rows)
+dashboard/data/
+.venv-dashboard/
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+
+# Local StockScope export and virtual environment (keep these local)
+dashboard/data/
+.venv-dashboard/
+# StockScope local dashboard data and Python environment
+dashboard/data/
+.venv-dashboard/
+__pycache__/
+*.py[cod]
